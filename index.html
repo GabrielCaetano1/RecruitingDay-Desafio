@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>HouseJS</title>
+    <link rel="icon" href="./assets/logo-preta-housejs-fundo-transparente.svg">
+</head>
+<body>
+    <header>
+        <img src="./assets/logo-preta-housejs-fundo-transparente.svg" alt="imagem central">
+        <h1>HouseJS Curiosidades:</h1>
+        <p>Descubra curiosidades incriveis com sua comunidade preferida</p>
+    </header>
+
+    <main>
+        <section id="intro">
+            <h2>Tema de hoje - Gatos</h2>
+            <p>Os gatos são criaturas fascinantes, conhecidas por sua natureza independente, brincadeiras e ronronados afetuosos. Seja você um amante de gatos de longa data ou apenas curioso, este site explora o que torna os gatos tão especiais.</p>
+        </section>
+        
+        <section id="facts">
+            <h2>Fatos Curiosos:</h2>
+            <ul class="facts-list" id="factsList">
+                <li>Os gatos podem dormir até 16 horas por dia!</li>
+                <li>Um grupo de gatos em inglês é chamado de "clowder".</li>
+                <li>Os gatos têm mais de 20 músculos que controlam suas orelhas.</li>
+                <li>O primeiro gato no espaço foi uma gata francesa chamada Félicette em 1963.</li>
+                <li>Os gatos podem pular até seis vezes o seu comprimento.</li>
+            </ul>
+            <button onclick="shuffleFacts()">Embaralhar</button>
+        </section>
+
+        <section id="gallery">
+            <h2>Galeria de Gatinhos</h2>
+            <p>Deleite seus olhos com essas adoráveis ​​imagens de felinos:</p>
+            <div class="cat-gallery">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9546addd-ba3c-4569-b089-b07ae70c917a.png" alt="Portrait of a fluffy orange tabby cat with green eyes looking directly at the camera in a cozy indoor setting with soft lighting" />
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/78c0049e-1ff8-4585-8eb8-829a1bdff8de.png" alt="Side view of a sleek black cat sitting on a windowsill with sun rays creating a halo effect around its fur" />
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7899b3d5-169a-402c-a464-9d3b59ad41b4.png" alt="Playful kitten chasing a string toy in a vibrant garden with bright flowers and lush greenery in the background" />
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/545103aa-f498-4ddf-996c-bf425f951e42.png" alt="Relaxed Maine Coon cat lounging on a patterned sofa with a content expression and paws stretched out comfortably" />
+            </div>
+        </section>
+
+        <section id="interactive">
+            <h2>Perguntas Interativas:</h2>
+            <p>Sobre a criação deste site, responda:</p>
+            <div>
+                <button onclick="revealAnswer(1)">Qual a principal função do Javascript nessa página?</button>
+                <p class="answer" id="answer1" style="display:none;">Criar interatividade e dinamicidade</p>
+            </div>
+            <div>
+                <button onclick="revealAnswer(2)">Qual a principal diferença entre o Javascript e o Typescript?</button>
+                <p class="answer" id="answer2" style="display:none;">JavaScript é uma linguagem de tipagem dinâmica, amplamente usada para web enquanto o TypeScript é um superset do JavaScript que adiciona tipagem estática. Em resumo: JS é mais flexível, TS é mais seguro e escalável para projetos grandes.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>©2025 Recruiting Day Challenge. Made with love by a bad developer.</p>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>

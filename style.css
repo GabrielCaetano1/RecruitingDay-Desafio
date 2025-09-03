@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #0097b2, #000000);
+    color: #2d3436;
+    overflow-x: hidden;
+}
+
+header {
+    background: #000000;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header img{
+    width: 150px;
+    height: 150px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    animation: bounceIn 2s;
+}
+
+header p {
+    margin: 0.5rem 0 0;
+    font-size: 1.2rem;
+}
+
+@keyframes bounceIn {
+    0% { transform: scale(0); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+
+section {
+    margin-bottom: 3rem;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+
+section h2 {
+    color: #fb9203;
+    border-bottom: 3px solid #383838f3;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.facts-list {
+    list-style: none;
+    padding: 0;
+}
+
+.facts-list li {
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+    background: #ffeaa7;
+    border-radius: 5px;
+}
+
+.cat-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.cat-gallery img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.cat-gallery img:hover {
+    transform: scale(1.05);
+}
+
+button {
+    background: #383838f3;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 1rem 0;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #00cec9;
+}
+
+footer {
+background: #383838f3;
+color: white;
+text-align: center;
+padding: 1rem;
+position: relative;
+bottom: 0;
+width: 100%;
+margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+header h1 {
+    font-size: 2rem;
+}
+.cat-gallery img {
+    width: 100%;
+    height: 150px;
+}}
